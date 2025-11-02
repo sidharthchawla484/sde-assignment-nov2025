@@ -1,0 +1,10 @@
+{
+  "name": "sde-assignment-nov2025",
+  "version": "1.0.0",
+  "description": "Merge time ranges assignment",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "license": "MIT"
+}
